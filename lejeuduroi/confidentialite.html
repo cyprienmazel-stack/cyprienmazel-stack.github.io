@@ -85,16 +85,17 @@ a{overflow-wrap:anywhere}.return{margin:18px 0 0}ul li{margin:8px 0}</style>
 <p>Le bouton Partager ouvre le menu de partage de l’iPhone avec un message contenant ton score. Tu choisis ensuite à qui l’envoyer.</p>
 
 <h3>7. Compteur anonyme de progression — avec la version 1.1</h3>
-<p>La version 1.1 ajoutera un compteur destiné à comprendre comment les joueurs progressent et à quel moment ils arrêtent de jouer. Il enverra automatiquement des événements à un serveur hébergé par Supabase.</p>
-<p>Les données envoyées comprendront :</p>
+<p>La version 1.1 ajoutera un compteur destiné à comprendre comment les joueurs progressent et à quel moment ils arrêtent de jouer. Il enverra automatiquement des données à un serveur hébergé par Supabase, sans aucun identifiant aléatoire ni identifiant d’installation.</p>
+<p>Le jeu enverra uniquement, selon l’événement :</p>
 <ul>
-<li>un identifiant aléatoire créé par le jeu et conservé dans sa sauvegarde, qui permet de regrouper les événements d’une même installation ;</li>
-<li>la version du jeu et l’heure de chaque événement ;</li>
-<li>le premier lancement, le début, la victoire, la défaite ou l’abandon d’un niveau, et la réalisation d’une étape du château ;</li>
-<li>selon l’événement : le niveau, le mode de jeu, la cause de la défaite, la durée, le nombre d’étoiles, l’étape du château et le numéro de l’essai.</li>
+<li>le type d’événement : premier lancement, début, victoire, défaite ou abandon d’un niveau, ou réalisation d’une étape du château ;</li>
+<li>le niveau et le mode de jeu ;</li>
+<li>la raison d’une défaite ;</li>
+<li>la durée, le nombre d’étoiles, l’étape du château et le numéro de l’essai ;</li>
+<li>la version du jeu.</li>
 </ul>
-<p>Ces données ne contiennent ni ton nom, ni ton identifiant publicitaire, ni ton identifiant Apple, ni la langue ou le modèle de ton appareil. Le serveur enregistrera aussi l’heure de réception. Le service de réception n’enregistrera pas ton adresse IP avec ces événements, mais, comme pour toute connexion internet, le serveur reçoit techniquement cette adresse, et les journaux techniques de l’hébergeur peuvent la contenir.</p>
-<p>Sans connexion, le jeu conservera jusqu’à 200 événements en attente sur ton appareil pour réessayer de les envoyer plus tard. Les événements enregistrés sur le serveur sont prévus pour être supprimés au bout de 13 mois.</p>
+<p>Ces données ne contiennent ni ton nom, ni ton identifiant publicitaire, ni ton identifiant Apple. Le serveur tient uniquement des totaux par jour pour ce compteur, sans pouvoir regrouper les événements d’un même joueur. Les totaux journaliers de plus de 13 mois sont supprimés.</p>
+<p>Le service de compteur n’enregistre pas ton adresse IP dans ces totaux. Comme pour toute connexion internet, le serveur reçoit techniquement cette adresse, et les journaux techniques de l’hébergeur peuvent la contenir.</p>
 
 <h3>Contact</h3>
 <p>Pour toute question sur cette page, écris à <a href="mailto:idletimber@gmail.com">idletimber@gmail.com</a>.</p>
@@ -133,16 +134,17 @@ a{overflow-wrap:anywhere}.return{margin:18px 0 0}ul li{margin:8px 0}</style>
 <p>The Share button opens the iPhone share menu with a message containing your score. You then choose who to send it to.</p>
 
 <h3>7. Anonymous progress counter — with version 1.1</h3>
-<p>Version 1.1 will add a counter to help understand how players progress and when they stop playing. It will automatically send events to a server hosted by Supabase.</p>
-<p>The data sent will include:</p>
+<p>Version 1.1 will add a counter to help understand how players progress and when they stop playing. It will automatically send data to a server hosted by Supabase, without any random identifier or installation identifier.</p>
+<p>Depending on the event, the game will send only:</p>
 <ul>
-<li>a random identifier created by the game and kept in its save, which groups events from the same installation;</li>
-<li>the game version and the time of each event;</li>
-<li>the first launch; the start, win, loss, or abandonment of a level; and the completion of a castle step;</li>
-<li>depending on the event: the level, game mode, reason for losing, duration, number of stars, castle step, and attempt number.</li>
+<li>the type of event: first launch; start, win, loss, or abandonment of a level; or completion of a castle step;</li>
+<li>the level and game mode;</li>
+<li>the reason for a loss;</li>
+<li>the duration, number of stars, castle step, and attempt number;</li>
+<li>the game version.</li>
 </ul>
-<p>This data does not contain your name, advertising identifier, Apple identifier, device language, or device model. The server will also record the time it receives the data. The receiving service will not store your IP address with these events, but, as with any internet connection, the server technically receives this address, and the hosting provider’s technical logs may contain it.</p>
-<p>Without a connection, the game will keep up to 200 pending events on your device and try to send them later. Events stored on the server are planned to be deleted after 13 months.</p>
+<p>This data does not contain your name, advertising identifier, or Apple identifier. For this counter, the server keeps only daily totals and cannot group events from the same player. Daily totals older than 13 months are deleted.</p>
+<p>The counter service does not store your IP address in these totals. As with any internet connection, the server technically receives this address, and the hosting provider’s technical logs may contain it.</p>
 
 <h3>Contact</h3>
 <p>For any question about this page, email <a href="mailto:idletimber@gmail.com">idletimber@gmail.com</a>.</p>
